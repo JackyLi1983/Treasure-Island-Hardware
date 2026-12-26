@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jackyli1983.github.io/Treasure-Island-Hardware/sitemap.xml
